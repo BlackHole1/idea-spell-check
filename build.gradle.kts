@@ -24,7 +24,7 @@ kotlin {
 dependencies {
     // kotlinx-serialization and kotlinx-datetime are bundled with the IDE and must not be shipped again:
     // https://plugins.jetbrains.com/docs/intellij/using-kotlin.html#other-bundled-kotlin-libraries
-    implementation("com.akuleshov7:ktoml-core:0.7.1") {
+    implementation("com.akuleshov7:ktoml-core:0.8.0") {
         exclude(group = "org.jetbrains.kotlinx")
     }
 
